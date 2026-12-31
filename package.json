@@ -1,0 +1,22 @@
+{
+  "name": "sip-rkt-rkjm-2027",
+  "version": "2.0.0",
+  "description": "Sistem Informasi Penyusunan RKT & RKJM Berbasis Rapor Pendidikan (KEMENDIKDASMEN • @REF2027)",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve . -l 3000",
+    "start": "npx serve . -l 3000"
+  },
+  "keywords": [
+    "rkt",
+    "rkas",
+    "rkjm",
+    "rapor-pendidikan",
+    "bosp",
+    "kemendikdasmen",
+    "sekolah",
+    "vercel"
+  ],
+  "author": "KEMENDIKDASMEN • @REF2027",
+  "license": "MIT"
+}

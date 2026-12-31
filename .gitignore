@@ -1,0 +1,14 @@
+# Dependencies & local caches
+node_modules/
+.vercel/
+.DS_Store
+Thumbs.db
+
+# Environment & logs
+.env
+.env.local
+*.log
+
+# IDE
+.vscode/
+.idea/
